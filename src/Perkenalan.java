@@ -20,5 +20,11 @@ public class Perkenalan {
 
         System.out.print("Masukkan asal kota : ");
         String asalKota = scanner.nextLine();
+
+        System.out.println();
+        System.out.println("Halo! Nama saya " + nama + " (NIM " + nim + "), umur " + umur + " tahun,");
+        System.out.println("tinggi " + tinggi + " cm, berasal dari " + asalKota + ".");
+
+        scanner.close();
     }
 }
